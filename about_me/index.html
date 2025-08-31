@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My first website</title>
+  <h1>Hello! My name is Yasmin 😀</h1>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Learn more about me 👋</h1> 
+
+    <div class="card">
+      <p>What is my favorite food?</p>
+      <button onclick="showAnswer('food')">Show Answer!</button>
+      <div id="food" class="answer">
+        <p>Pizza! 🍕</p>
+        <img src="images/pizza.jpg" alt="Pizza">
+      </div>
+    </div>
+
+    <div class="card">
+      <p>What is my favorite subject?</p>
+      <button onclick="showAnswer('subject')">Show Answer!</button>
+      <div id="subject" class="answer">
+        <p>IT!💻</p>
+        <img src="images/coding.jpg" alt="IT">
+      </div>
+    </div>
+
+    <div class="card">
+      <p>What is my favorite pet?</p>
+      <button onclick="showAnswer('pet')">Show Answer!</button>
+      <div id="pet" class="answer">
+        <p>My dog Max! 🐶</p>
+        <img src="images/dog.jpg" alt="Dog">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
